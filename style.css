@@ -63,3 +63,20 @@ footer a:hover{color:var(--ink)}
 .you{margin:10px 0 0;font:italic 300 clamp(32px,5vw,68px)/1 var(--serif);color:var(--glow)}
 .ex{text-decoration:underline;text-decoration-color:var(--soft);text-underline-offset:4px}
 .ex:hover{color:var(--glow)}
+.after{margin-top:20px}
+.list b a{font-weight:400}
+.verify label{display:block;color:var(--soft);margin-bottom:14px}
+.verify .field{display:flex;gap:12px;flex-wrap:wrap}
+.verify input{flex:1 1 260px;background:transparent;border:1px solid var(--line);color:var(--ink);font:400 18px/1 Jost,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:16px 18px;min-height:52px;border-radius:0}
+.verify input::placeholder{color:#4a463f}
+.verify input:focus{outline:none;border-color:var(--glow)}
+.verify button{background:var(--ink);color:var(--bg);border:0;font:400 14px/1 Jost,system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;padding:0 28px;min-height:52px;cursor:pointer}
+.verify button:hover{background:var(--glow)}
+.verify button:focus-visible{outline:1px solid var(--glow);outline-offset:4px}
+.result{margin:28px 0 0;font-size:18px;max-width:34em}
+.result:empty{display:none}
+.result.ok{color:var(--glow)}
+.result.ok b{color:var(--ink);font-weight:400}
+.result.no{color:#d8d2c4}
+header nav a{white-space:nowrap}
+@media(max-width:760px){header{grid-template-columns:auto 1fr;gap:16px}.mark{grid-column:1;text-align:left;font-size:12px}header nav:first-child{grid-column:2;justify-self:end;gap:14px;font-size:13px}}
